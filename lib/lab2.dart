@@ -19,14 +19,14 @@ enum PlaybackState {
 extension DurationExtention on Duration {
   String toReadableString(){
     if (inHours > 0){
-      return '$inHoursч ${inMinutes.remainder(60)}м';
+      return '$inHours:${inMinutes.remainder(60)}:${inSeconds.remainder(60)}';
     }
 
     else if (inMinutes > 0) {
-      return '$inMinutesм ${inSeconds.remainder(60)}с';
+      return '$inMinutes:${inSeconds.remainder(60)}';
     }
     else {
-      return '${inSeconds}c';
+      return '0:${inSeconds}';
     }
   }
 }
@@ -38,6 +38,7 @@ class Song {
   final String artist;
   final Duration duration;
   final Genre genre;
+  final String image;
   bool liked;
 
   Song({
@@ -46,6 +47,7 @@ class Song {
     required this.artist,
     required this.duration,
     required this.genre,
+    required this.image,
     this.liked = false,
   });
 
@@ -89,14 +91,16 @@ class MusicPlayer {
           title: 'Хот вилз',
           artist: 'DSPD',
           duration: Duration(minutes: 2, seconds: 52),
-          genre: Genre.rock
+          genre: Genre.rock,
+          image: 'https://avatars.yandex.net/get-music-content/10129881/f3cf1afc.a.30561322-1/200x200'
       ),
       Song(
           id: 2,
           title: 'Кем я стал',
           artist: 'DSPD',
           duration: Duration(minutes: 2, seconds: 52),
-          genre: Genre.rock
+          genre: Genre.rock,
+          image: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/ef/13/abef1361-d870-33d6-0ac5-bbf489f89c32/0.jpg/1200x630bb.jpg'
       ),
     ];
     _songList = songs;
