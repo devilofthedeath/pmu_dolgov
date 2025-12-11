@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
-import '../../lab2.dart';
-part 'songs.dart';
+import '../../domain/models/Song.dart';
+import '../../domain/models/Playlist.dart';
+import '../../domain/models/MusicPlayer.dart';
+import '../../domain/models/DurationExtention.dart';
+import '../artist_page/artist_page.dart';
+part 'song.dart';
 
 class Body extends StatefulWidget {
   const Body({super.key, required this.title});
@@ -20,8 +24,8 @@ class _BodyState extends State<Body> {
 
         title: Text(widget.title),
       ),
-      body: const SongList(),
 
+      body: const SongList(),
     );
   }
 }

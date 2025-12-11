@@ -1,5 +1,6 @@
 part of 'home_page.dart';
 
+
 class SongList extends StatelessWidget {
   const SongList({super.key});
 
@@ -56,12 +57,19 @@ class _SongWidgetState extends State<SongWidget> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            _isLiked
-                ? 'Добавлено в избранное: ${widget.song.title}'
-                : 'Удалено из избранного: ${widget.song.title}',
-          ),
+              _isLiked ? '❤️ Добавлено: ${widget.song.title}'
+                  : '🤍 Удалено: ${widget.song.title}'),
           backgroundColor: Colors.deepPurpleAccent,
           duration: const Duration(seconds: 2),
+          behavior: SnackBarBehavior.floating,
+          margin: EdgeInsets.only(
+            bottom: MediaQuery.of(context).size.height - 100,
+            left: 20,
+            right: 20,
+          ),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(12),
+          ),
         ),
       );
     });
@@ -69,6 +77,14 @@ class _SongWidgetState extends State<SongWidget> {
 
   @override
   Widget build(BuildContext context) {
+    void _goToArtistPage(BuildContext context) {
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => ArtistPage(artist: artists[0],),
+        ),
+      );
+    }
     return Container(
       margin: const EdgeInsets.all(8),
       padding: const EdgeInsets.all(16),
@@ -94,8 +110,7 @@ class _SongWidgetState extends State<SongWidget> {
               alignment: Alignment.center,
               children: [
                 Image.network(
-                    //widget.song.image,
-                  'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs1yJfkr6gSH3CPF9CSuUsm9mKqL52UYq0Iw&s',
+                    widget.song.image,
                     fit: BoxFit.cover
                 ),
                 Container(
@@ -170,6 +185,14 @@ class _SongWidgetState extends State<SongWidget> {
                 ),
 
               )
+          ),
+          IconButton(
+            onPressed: () => _goToArtistPage(context),
+            icon: const Icon(
+              Icons.person_outline,
+              color: Colors.white,
+            ),
+            tooltip: 'Перейти к артисту',
           ),
         ],
       ),

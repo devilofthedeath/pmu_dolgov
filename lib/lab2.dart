@@ -102,6 +102,54 @@ class MusicPlayer {
           genre: Genre.rock,
           image: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/ef/13/abef1361-d870-33d6-0ac5-bbf489f89c32/0.jpg/1200x630bb.jpg'
       ),
+      Song(
+          id: 3,
+          title: 'Хот вилз',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://avatars.yandex.net/get-music-content/10129881/f3cf1afc.a.30561322-1/200x200'
+      ),
+      Song(
+          id: 4,
+          title: 'Кем я стал',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/ef/13/abef1361-d870-33d6-0ac5-bbf489f89c32/0.jpg/1200x630bb.jpg'
+      ),
+      Song(
+          id: 5,
+          title: 'Хот вилз',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://avatars.yandex.net/get-music-content/10129881/f3cf1afc.a.30561322-1/200x200'
+      ),
+      Song(
+          id: 6,
+          title: 'Кем я стал',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/ef/13/abef1361-d870-33d6-0ac5-bbf489f89c32/0.jpg/1200x630bb.jpg'
+      ),
+      Song(
+          id: 7,
+          title: 'Хот вилз',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://avatars.yandex.net/get-music-content/10129881/f3cf1afc.a.30561322-1/200x200'
+      ),
+      Song(
+          id: 8,
+          title: 'Кем я стал',
+          artist: 'DSPD',
+          duration: Duration(minutes: 2, seconds: 52),
+          genre: Genre.rock,
+          image: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/ef/13/abef1361-d870-33d6-0ac5-bbf489f89c32/0.jpg/1200x630bb.jpg'
+      ),
     ];
     _songList = songs;
     print('Плейлист загружен');
